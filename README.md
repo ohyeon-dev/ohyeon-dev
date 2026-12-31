@@ -13,7 +13,7 @@
 
 ## 스터디
 
-- [algorithm-study](https://github.com/bread-16/algorithm-study): 2026년 8~9월 알고리즘 스터디 참여, 풀이 전략과 시간 복잡도를 정리해 Pull Request로 공유
+- [algorithm-study](https://github.com/bread-16/algorithm-study): 2026년 7~9월 알고리즘 스터디 참여, 풀이 전략과 시간 복잡도를 정리해 Pull Request로 공유
 
 ## 기술
 
